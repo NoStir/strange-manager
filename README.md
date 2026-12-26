@@ -23,3 +23,5 @@ GitHub Pages publishes `main:/docs`. The site is static HTML/CSS/JavaScript with
 For a new release, update `docs/downloads.json`, the four links/sizes/checksums in `docs/index.html`, version labels, `docs/SHA256SUMS.txt` and the matching guides under `docs/guides/`. Upload the release assets before linking a new version. Preserve the distinction between Windows owner observations and Linux live acceptance. Do not imply that all detected counters persist.
 
 Website source is MIT licensed. Bundled plugin and third-party components retain their respective licenses and notices inside each ZIP.
+
+The backpack-inspired website headings use self-hosted [Lilita One](https://github.com/google/fonts/tree/main/ofl/lilitaone) by Juan Montoreano, under the [SIL Open Font License 1.1](docs/assets/fonts/OFL.txt). The font and its original license are included under `docs/assets/fonts/`. This is a community design inspired by TF2, not a Valve interface or font.
