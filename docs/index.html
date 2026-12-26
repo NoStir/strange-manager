@@ -1,50 +1,156 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Strange Manager — TF2 server plugin</title>
-  <meta name="description" content="A standalone TF2 server plugin with an !strange menu for equipped Strange weapons, parts, hats and miscs. Download for Windows or Linux.">
-  <meta name="theme-color" content="#252520"><meta property="og:title" content="Strange Manager for TF2"><meta property="og:description" content="Your Stranges. Your server. Four download options, with setup guides included."><meta property="og:type" content="website">
-  <link rel="icon" type="image/svg+xml" href="assets/mark.svg"><link rel="stylesheet" href="assets/style.css"><script src="assets/site.js" defer></script>
+  <meta name="description" content="Strange Manager for TF2. An in-game menu for equipped Strange item counters. Windows and Linux downloads, installation guides and source.">
+  <meta name="theme-color" content="#211f1c">
+  <meta property="og:title" content="Strange Manager for TF2">
+  <meta property="og:description" content="SourceMod plugin. Windows and Linux downloads, with or without bundled SourceMod and Metamod.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="stylesheet" href="assets/style.css?v=2">
+  <script src="assets/site.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header wrap"><a class="brand" href="./" aria-label="Strange Manager home"><img src="assets/mark.svg" alt="" width="35" height="35"><span>STRANGE<span class="brand-light">MANAGER</span></span></a><nav aria-label="Main navigation"><a href="#downloads">Downloads</a><a href="#setup">Setup</a><a class="github-link" href="https://github.com/NoStir/strange-manager">GitHub <span aria-hidden="true">↗</span></a></nav></header>
-  <main id="main">
-    <section class="hero wrap" aria-labelledby="hero-title"><div class="hero-copy"><div class="eyebrow"><span class="small-rule"></span> A TEAM FORTRESS 2 SERVER PLUGIN</div><h1 id="hero-title">Your Stranges.<br><span>Your server.</span></h1><p class="hero-description">Manage counters on equipped Strange weapons, parts, hats and miscs. All from one in-game menu.</p><div class="hero-actions"><a class="cta" href="#downloads">Get Strange Manager <span aria-hidden="true">↓</span></a><span class="version">VERSION 1.3.0</span></div><div class="hero-note"><span aria-hidden="true">+</span> No SMAK client or TF2Attributes required.</div></div>
-      <div class="menu-preview" aria-label="Example of the Strange Manager menu"><div class="preview-top"><span>SERVER INVENTORY</span><span class="preview-dot" aria-hidden="true"></span></div><div class="preview-weapon"><svg class="counter-art" viewBox="0 0 300 108" role="img" aria-label="A mechanical counter showing one increment"><g fill="none" stroke="currentColor"><rect x="4" y="5" width="292" height="95" rx="6" stroke-width="2"/><path d="M13 15h274v75H13z" opacity=".25"/><path d="M58 16v73M104 16v73M150 16v73M196 16v73M242 16v73" opacity=".3"/></g><text x="24" y="73" textLength="251" lengthAdjust="spacingAndGlyphs">000001</text></svg><span class="preview-caption">ONE MENU. YOUR EQUIPPED ITEMS.</span></div><div class="preview-title"><span>Strange Manager</span><code>!strange</code></div><ul class="preview-options"><li><span class="check" aria-hidden="true">✓</span> Kills <span class="preview-index">01</span></li><li><span class="check" aria-hidden="true">✓</span> Headshot Kills <span class="preview-index">02</span></li><li class="preview-continue">Continue <span aria-hidden="true">→</span></li></ul><p class="preview-disclaimer">Illustrative menu · available counters depend on your item.</p></div>
+  <header class="site-header wrap">
+    <a class="site-name" href="./">NoStir <span>/ TF2 plugins</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#downloads">Downloads</a>
+      <a href="#setup">Installation</a>
+      <a href="https://github.com/NoStir/strange-manager">GitHub</a>
+    </nav>
+  </header>
+  <main id="main" class="wrap">
+    <section class="intro" aria-labelledby="title">
+      <div class="release-line">Team Fortress 2 <span>SourceMod plugin</span></div>
+      <h1 id="title">Strange Manager</h1>
+      <p>Increment counters on equipped Strange weapons, parts, hats and miscs.
+        Players select an item and its counters through the <code>!strange</code> chat menu.</p>
+      <p class="intro-note">Runs on the server. No SMAK client or TF2Attributes required.</p>
     </section>
-    <div class="feature-strip"><div class="wrap feature-inner"><span><b>01</b> Automatic equipped-item detection</span><span><b>02</b> Multiple counters together</span><span><b>03</b> An in-game <code>!strange</code> menu</span></div></div>
-    <section id="downloads" class="downloads wrap" aria-labelledby="download-title"><div class="section-heading"><div><div class="eyebrow">PICK YOUR PACKAGE</div><h2 id="download-title">Ready for your server.</h2></div><p>Starting fresh? Get the full bundle.<br>Already have SourceMod + Metamod? Get the smaller package.</p></div><div class="platform-grid"><article class="platform-card" aria-labelledby="windows-title"><div class="platform-heading"><div class="platform-name"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4.4 10.6 3.4V10H3zm9.1-1.2L21 2v8h-8.9zM3 11.5h7.6V18L3 17zm9.1 0H21v8l-8.9-1.2z"/></svg><h3 id="windows-title">Windows</h3></div><span class="status ">Owner-tested</span></div><p class="platform-intro">For Windows TF2 dedicated servers. <span>32-bit + 64-bit</span></p><div class="package full">
-              <div class="package-title"><h4>Full bundle</h4><span>90.0 MB</span></div>
-              <p>Includes SourceMod, Metamod and SteamWorks.</p>
-              <a class="download primary" href="https://github.com/NoStir/strange-manager/releases/download/v1.3.0/smak-strange-manager-1.3.0-windows.zip" aria-label="Download Windows Full bundle"><span>Download ZIP</span><span aria-hidden="true">↓</span></a>
-              <div class="guide-links"><a href="guides/windows-full/README.txt">Setup guide <span aria-hidden="true">↗</span></a><a href="guides/windows-full/AI-Setup-README.txt" download>AI setup file <span aria-hidden="true">↓</span></a></div>
-              <details class="checksum"><summary>SHA-256 checksum</summary><code>deb5cb0ad831af0dfeb5579ad4e59ea40f93f776c73bd77e238c1a7a1905b707</code><button type="button" data-copy="deb5cb0ad831af0dfeb5579ad4e59ea40f93f776c73bd77e238c1a7a1905b707" aria-label="Copy checksum for Windows Full bundle">Copy checksum</button></details>
-            </div><div class="package ">
-              <div class="package-title"><h4>Existing server</h4><span>1.6 MB</span></div>
-              <p>Keep your SourceMod + Metamod. SteamWorks included.</p>
-              <a class="download secondary" href="https://github.com/NoStir/strange-manager/releases/download/v1.3.0/smak-strange-manager-1.3.0-windows-no-sm-mm.zip" aria-label="Download Windows Existing server"><span>Download ZIP</span><span aria-hidden="true">↓</span></a>
-              <div class="guide-links"><a href="guides/windows-existing/README.txt">Setup guide <span aria-hidden="true">↗</span></a><a href="guides/windows-existing/AI-Setup-README.txt" download>AI setup file <span aria-hidden="true">↓</span></a></div>
-              <details class="checksum"><summary>SHA-256 checksum</summary><code>3280861a0b45233dc7e8f68191b351a334801589188b20aafcc4783c5f6e904d</code><button type="button" data-copy="3280861a0b45233dc7e8f68191b351a334801589188b20aafcc4783c5f6e904d" aria-label="Copy checksum for Windows Existing server">Copy checksum</button></details>
-            </div></article>
-<article class="platform-card" aria-labelledby="linux-title"><div class="platform-heading"><div class="platform-name"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 10 18H2zm0 4L5.4 18h13.2z"/><circle cx="12" cy="15" r="1.4"/></svg><h3 id="linux-title">Linux</h3></div><span class="status experimental">Test release</span></div><p class="platform-intro">Built for Linux; live server testing is pending. <span>32-bit + 64-bit</span></p><div class="package full">
-              <div class="package-title"><h4>Full bundle</h4><span>94.1 MB</span></div>
-              <p>Includes SourceMod, Metamod and SteamWorks.</p>
-              <a class="download primary" href="https://github.com/NoStir/strange-manager/releases/download/v1.3.0/smak-strange-manager-1.3.0-linux.zip" aria-label="Download Linux Full bundle"><span>Download ZIP</span><span aria-hidden="true">↓</span></a>
-              <div class="guide-links"><a href="guides/linux-full/README.txt">Setup guide <span aria-hidden="true">↗</span></a><a href="guides/linux-full/AI-Setup-README.txt" download>AI setup file <span aria-hidden="true">↓</span></a></div>
-              <details class="checksum"><summary>SHA-256 checksum</summary><code>f2b77b1f68176083171a7e0415cf2ff9b02fcf06c51ce7f8fa9838dbfe31f23e</code><button type="button" data-copy="f2b77b1f68176083171a7e0415cf2ff9b02fcf06c51ce7f8fa9838dbfe31f23e" aria-label="Copy checksum for Linux Full bundle">Copy checksum</button></details>
-            </div><div class="package ">
-              <div class="package-title"><h4>Existing server</h4><span>2.6 MB</span></div>
-              <p>Keep your SourceMod + Metamod. SteamWorks included.</p>
-              <a class="download secondary" href="https://github.com/NoStir/strange-manager/releases/download/v1.3.0/smak-strange-manager-1.3.0-linux-no-sm-mm.zip" aria-label="Download Linux Existing server"><span>Download ZIP</span><span aria-hidden="true">↓</span></a>
-              <div class="guide-links"><a href="guides/linux-existing/README.txt">Setup guide <span aria-hidden="true">↗</span></a><a href="guides/linux-existing/AI-Setup-README.txt" download>AI setup file <span aria-hidden="true">↓</span></a></div>
-              <details class="checksum"><summary>SHA-256 checksum</summary><code>f2ebdde7b1657094f25ba29b180af525e85d742ee4bcfcfc8536a847707499e7</code><button type="button" data-copy="f2ebdde7b1657094f25ba29b180af525e85d742ee4bcfcfc8536a847707499e7" aria-label="Copy checksum for Linux Existing server">Copy checksum</button></details>
-            </div></article></div><p class="download-note">Every ZIP includes SteamWorks, source/license notices, a README and an AI setup file. Full bundles also include SourceMod 1.12 + Metamod 1.12. The TF2 server itself is not included.</p></section>
-    <section id="setup" class="setup"><div class="wrap"><div class="section-heading"><div><div class="eyebrow">FROM ZIP TO !STRANGE</div><h2>A short setup.</h2></div><span class="setup-tag">YOUR EXISTING CONFIGS STAY YOURS</span></div><ol class="steps"><li><span class="step-number">01 /</span><h3>Choose &amp; unpack</h3><p>Pick your OS and package. Read its setup guide, then stop your server before replacing native extensions.</p></li><li><span class="step-number">02 /</span><h3>Install what you need</h3><p>For a fresh setup, install bundled Metamod, then SourceMod. Merge the plugin’s <code>addons</code> into <code>tf</code>. Keep compatible existing frameworks.</p></li><li><span class="step-number">03 /</span><h3>Restart &amp; open</h3><p>Check that the plugin and extensions loaded, spawn, and type <code>!strange</code>. Select an item, tick its counters and review before starting.</p></li></ol><div class="ai-callout"><div class="ai-symbol" aria-hidden="true">&gt;_</div><div><h3>Let your agent handle setup.</h3><p>Give it your chosen ZIP and <strong>AI-Setup-README.txt</strong>. Each package has instructions for its exact platform and edition.</p></div><a href="#downloads">Choose a package <span aria-hidden="true">↑</span></a></div></div></section>
-    <section class="questions wrap" aria-labelledby="questions-title"><div><div class="eyebrow">BEFORE YOU START</div><h2 id="questions-title">A few useful details.</h2></div><div class="faq-list"><details><summary>Can I select more than one counter?</summary><p>Yes. For example, select Kills and Headshot Kills together. The amount applies per selected counter: 10 each means 20 separate reports.</p></details><details><summary>What does reporting require?</summary><p>You need an owned, equipped item with a detected counter and an alive authenticated enemy human on the server. The default budget is 20 reports per second, shared across players and counters; server frames can make the actual rate slower.</p></details><details><summary>Do all detected counters get credited?</summary><p>No guarantee. Submitted reports are not saved-credit acknowledgements. Check a freshly reloaded Steam inventory to confirm changes. Spirit of Giving’s Gifts Given counter is detected, but standalone reporting has not demonstrated saved credit.</p></details><details><summary>What is the Linux release status?</summary><p>The 32-bit and 64-bit readers compile and have passed static binding and package checks. Live Linux loading, gameplay and persistent inventory updates still need testing.</p></details><details><summary>Will TF2 updates require a new plugin?</summary><p>The reader uses editable gamedata and has no fixed TF2 version or file-hash lock. Actual changes to game code or layouts can still require updated gamedata.</p></details></div></section>
+
+    <section id="downloads" aria-labelledby="downloads-title">
+      <div class="section-heading">
+        <h2 id="downloads-title">Downloads <span>v1.3.0</span></h2>
+        <a href="https://github.com/NoStir/strange-manager/releases/tag/v1.3.0">Release notes</a>
+      </div>
+      <p class="section-note">Use the full bundle for a fresh installation. If you already have SourceMod and Metamod, use Plugin + SteamWorks.</p>
+      <article class="platform" aria-labelledby="windows-title">
+        <header class="platform-heading">
+          <h3 id="windows-title">Windows <span>32 / 64-bit</span></h3>
+          <p>Tested on the owner’s server</p>
+        </header>
+          <div class="package">
+            <div class="package-info">
+              <h4>Full bundle</h4>
+              <p>SourceMod, Metamod and SteamWorks included.</p>
+              <div class="package-links">
+                <a href="guides/windows-full/README.txt">README</a>
+                <a href="guides/windows-full/AI-Setup-README.txt" download>AI setup file</a>
+              </div>
+            </div>
+            <div class="package-download">
+              <a class="download" href="https://github.com/NoStir/strange-manager/releases/download/v1.3.0/smak-strange-manager-1.3.0-windows.zip" aria-label="Download Windows Full bundle">Download ZIP <span aria-hidden="true">↓</span></a>
+              <span class="file-size">90.0 MB</span>
+            </div>
+            <details class="checksum">
+              <summary>SHA-256</summary>
+              <div><code>deb5cb0ad831af0dfeb5579ad4e59ea40f93f776c73bd77e238c1a7a1905b707</code><button type="button" data-copy="deb5cb0ad831af0dfeb5579ad4e59ea40f93f776c73bd77e238c1a7a1905b707" aria-label="Copy checksum for Windows Full bundle">Copy</button></div>
+            </details>
+          </div>
+          <div class="package">
+            <div class="package-info">
+              <h4>Plugin + SteamWorks</h4>
+              <p>For servers with SourceMod and Metamod installed. SteamWorks included.</p>
+              <div class="package-links">
+                <a href="guides/windows-existing/README.txt">README</a>
+                <a href="guides/windows-existing/AI-Setup-README.txt" download>AI setup file</a>
+              </div>
+            </div>
+            <div class="package-download">
+              <a class="download" href="https://github.com/NoStir/strange-manager/releases/download/v1.3.0/smak-strange-manager-1.3.0-windows-no-sm-mm.zip" aria-label="Download Windows Existing server">Download ZIP <span aria-hidden="true">↓</span></a>
+              <span class="file-size">1.6 MB</span>
+            </div>
+            <details class="checksum">
+              <summary>SHA-256</summary>
+              <div><code>3280861a0b45233dc7e8f68191b351a334801589188b20aafcc4783c5f6e904d</code><button type="button" data-copy="3280861a0b45233dc7e8f68191b351a334801589188b20aafcc4783c5f6e904d" aria-label="Copy checksum for Windows Existing server">Copy</button></div>
+            </details>
+          </div>
+      </article>
+      <article class="platform" aria-labelledby="linux-title">
+        <header class="platform-heading">
+          <h3 id="linux-title">Linux <span>32 / 64-bit</span></h3>
+          <p>Test release — live server testing is pending</p>
+        </header>
+          <div class="package">
+            <div class="package-info">
+              <h4>Full bundle</h4>
+              <p>SourceMod, Metamod and SteamWorks included.</p>
+              <div class="package-links">
+                <a href="guides/linux-full/README.txt">README</a>
+                <a href="guides/linux-full/AI-Setup-README.txt" download>AI setup file</a>
+              </div>
+            </div>
+            <div class="package-download">
+              <a class="download" href="https://github.com/NoStir/strange-manager/releases/download/v1.3.0/smak-strange-manager-1.3.0-linux.zip" aria-label="Download Linux Full bundle">Download ZIP <span aria-hidden="true">↓</span></a>
+              <span class="file-size">94.1 MB</span>
+            </div>
+            <details class="checksum">
+              <summary>SHA-256</summary>
+              <div><code>f2b77b1f68176083171a7e0415cf2ff9b02fcf06c51ce7f8fa9838dbfe31f23e</code><button type="button" data-copy="f2b77b1f68176083171a7e0415cf2ff9b02fcf06c51ce7f8fa9838dbfe31f23e" aria-label="Copy checksum for Linux Full bundle">Copy</button></div>
+            </details>
+          </div>
+          <div class="package">
+            <div class="package-info">
+              <h4>Plugin + SteamWorks</h4>
+              <p>For servers with SourceMod and Metamod installed. SteamWorks included.</p>
+              <div class="package-links">
+                <a href="guides/linux-existing/README.txt">README</a>
+                <a href="guides/linux-existing/AI-Setup-README.txt" download>AI setup file</a>
+              </div>
+            </div>
+            <div class="package-download">
+              <a class="download" href="https://github.com/NoStir/strange-manager/releases/download/v1.3.0/smak-strange-manager-1.3.0-linux-no-sm-mm.zip" aria-label="Download Linux Existing server">Download ZIP <span aria-hidden="true">↓</span></a>
+              <span class="file-size">2.6 MB</span>
+            </div>
+            <details class="checksum">
+              <summary>SHA-256</summary>
+              <div><code>f2ebdde7b1657094f25ba29b180af525e85d742ee4bcfcfc8536a847707499e7</code><button type="button" data-copy="f2ebdde7b1657094f25ba29b180af525e85d742ee4bcfcfc8536a847707499e7" aria-label="Copy checksum for Linux Existing server">Copy</button></div>
+            </details>
+          </div>
+      </article>
+      <p class="download-note">All four ZIPs include the plugin, native reader, source, licenses and setup guides. Full bundles include SourceMod 1.12 and Metamod 1.12. The TF2 server is a separate installation.</p>
+    </section>
+
+    <section id="setup" class="text-section" aria-labelledby="setup-title">
+      <h2 id="setup-title">Installation</h2>
+      <ol class="install-steps">
+        <li>Download your package and read its README. Stop the server before replacing native extensions.</li>
+        <li>For a new setup, install bundled Metamod, then SourceMod into <code>tf/</code>. Merge the plugin’s <code>addons/</code> into <code>tf/</code>. Keep compatible existing frameworks and configs.</li>
+        <li>Restart, check that the plugin and extensions loaded, then spawn and type <code>!strange</code> in chat. Select an item, tick the counters, choose an amount and confirm.</li>
+      </ol>
+      <p class="ai-note"><strong>Using an AI agent?</strong> Give it your chosen ZIP and its <code>AI-Setup-README.txt</code>. The file has instructions for that platform and package.</p>
+    </section>
+
+    <section class="text-section" aria-labelledby="notes-title">
+      <h2 id="notes-title">Usage &amp; compatibility</h2>
+      <dl class="notes">
+        <div><dt>Multiple counters</dt><dd>Select several counters together. The amount applies to each: 10 Kills + 10 Headshot Kills sends 20 separate reports.</dd></div>
+        <div><dt>Server requirements</dt><dd>Reporting requires an owned, equipped item with a detected counter and an alive authenticated enemy human. The default is 20 reports per second, shared across players and counters; server frames may lower the actual rate.</dd></div>
+        <div><dt>Saved counts</dt><dd>A submitted report is not confirmation of saved credit. Reload Steam inventory to check. Spirit of Giving is detected, but standalone reports have not demonstrated saved credit.</dd></div>
+        <div><dt>Linux status</dt><dd>32-bit and 64-bit readers compile and pass static binding and package checks. Live Linux loading, gameplay and saved inventory updates still need testing.</dd></div>
+        <div><dt>TF2 updates</dt><dd>The reader uses gamedata signatures with no fixed version or file-hash lock. Game code or layout changes can still require updated gamedata.</dd></div>
+      </dl>
+    </section>
   </main>
-  <footer class="wrap site-footer"><span>STRANGE MANAGER <span class="footer-version">/ v1.3.0</span></span><div><a href="SHA256SUMS.txt">Checksums</a><a href="https://github.com/NoStir/strange-manager/releases/tag/v1.3.0">Release notes</a><a href="https://github.com/NoStir/strange-manager/issues">Report an issue <span aria-hidden="true">↗</span></a></div><p>A community project by NoStir. Not affiliated with Valve.</p></footer>
+  <footer class="site-footer wrap">
+    <p>Strange Manager · NoStir</p>
+    <div><a href="SHA256SUMS.txt">Checksums</a><a href="https://github.com/NoStir/strange-manager/issues">Report an issue</a><a href="https://github.com/NoStir/strange-manager">Source &amp; releases</a></div>
+    <p class="disclaimer">Community project. Not affiliated with Valve.</p>
+  </footer>
   <div id="copy-status" role="status" aria-live="polite"></div>
 </body>
 </html>
