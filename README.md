@@ -1,12 +1,12 @@
 # Strange Manager for TF2
 
-A standalone SourceMod server plugin with an `!strange` menu for equipped Strange weapons, parts, hats and miscs. No SMAK client or TF2Attributes required.
+A standalone SourceMod server plugin with an `!strange` menu for equipped Strange weapons, parts, hats and miscs.
 
 **[Download and setup →](https://nostir.github.io/strange-manager/)**
 
 Four packages are available in **[Releases](https://github.com/NoStir/strange-manager/releases/tag/v1.3.0)**: Windows and Linux, each with or without bundled SourceMod + Metamod. All include SteamWorks, the normal README, an AI setup guide and source/license material.
 
-Linux32/64 is a test release. Compilation, static binding and package checks have passed; live Linux loading and saved inventory changes still need testing. Report submissions do not confirm saved credit; not every detected counter has demonstrated persistence.
+Linux32/64 is a test release. Compilation, static binding and package checks have passed; live Linux loading and saved inventory changes still need testing.
 
 ## Setup
 
