@@ -1,4 +1,11 @@
-Strange Manager 1.3.0 - For existing Windows SourceMod/Metamod TF2 servers
+Strange Manager 1.4.0 - For existing Windows SourceMod/Metamod TF2 servers
+BATCHED REPORTING IN 1.4.0
+Every menu-selected equipped weapon, part, hat or misc score event uses
+the same 1097 sender. It repeats omitted-increment +1 entries for the
+selected item and events. sm_strange_reports_per_second keeps its old
+name but now means shared envelopes/sec (default20);
+sm_strange_batch_entries defaults480. The packet cap is14,408 bytes,
+so fewer entries can fit. Status counts attempts, not saved credits.
 
 This SMALLER package assumes compatible Metamod and SourceMod1.12 already work
 on your Windows TF2 dedicated server. Neither framework runtime is included.
@@ -6,7 +13,7 @@ Keep your existing frameworks, launcher, architecture, settings and plugins.
 There is a separate full bundle for servers that need the framework archives.
 
 INCLUDED
-- Strange Manager menu1.3.0, native Reader1.2.0 for x86/x64, schema and gamedata.
+- Strange Manager menu1.4.0, native Reader1.2.0 for x86/x64, schema and gamedata.
 - SteamWorks1.2.167 for SourceMod1.12 Windows, both DLLs and its include.
 - Plugin/reader source, SDK/license notices, SteamWorks source and provenance.
 - AI-Setup-README.txt for handing this ZIP to your agent.
@@ -27,18 +34,19 @@ INSTALL INTO YOUR EXISTING SERVER
 4. Preserve existing tf/cfg/sourcemod/smak_strange.cfg settings; new defaults are:
      sm_strange_enabled "1"
      sm_strange_reports_per_second "20"
+     sm_strange_batch_entries "480"
    The plugin creates this file on first load if absent. Respect a custom rate.
 5. Restart normally. In the SERVER console check sm exts list and
-   sm plugins info smak_strange.smx. Expect SteamWorks, Reader1.2.0 and menu1.3.0
+   sm plugins info smak_strange.smx. Expect SteamWorks, Reader1.2.0 and menu1.4.0
    running. Reloading only the SMX cannot replace a loaded reader DLL.
 
 USING IT
 Spawn and open !strange. Choose an equipped Strange weapon, hat/misc or other
 detected item; tick installed counters/parts, Continue, choose a count PER
-counter, review and Start. Kills+Headshots at10 each means20 separate +1 reports.
+counter, review and Start. Kills+Headshots at10 each means20 nested +1 reports in one 1097 envelope.
 Reporting needs an authenticated spawned player and an alive enemy human.
-The default20/sec budget is shared by all counters/players, with a50ms minimum
-gap subject to server frames. Progress is report attempts, not saved-credit
+The default20 envelopes/sec budget is shared by all players. Each envelope
+can contain up to480 nested reports, subject to a14,408-byte packet cap. Progress is report attempts, not saved-credit
 acknowledgements. Check actual inventory before/after to verify saved changes.
 
 The reader uses editable gamedata signatures/layouts, with no TF2 file hash,

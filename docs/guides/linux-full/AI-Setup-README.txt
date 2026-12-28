@@ -1,4 +1,11 @@
 TASK: Install the accompanying FULL Linux Strange Manager test release.
+BATCHED REPORTING IN 1.4.0
+Every menu-selected equipped weapon, part, hat or misc score event uses
+the same 1097 sender. It repeats omitted-increment +1 entries for the
+selected item and events. sm_strange_reports_per_second keeps its old
+name but now means shared envelopes/sec (default20);
+sm_strange_batch_entries defaults480. The packet cap is14,408 bytes,
+so fewer entries can fit. Status counts attempts, not saved credits.
 SourceMod, Metamod and SteamWorks are bundled. Support both a fresh TF2 server
 and one with compatible existing frameworks. Read README.txt, manifest.json,
 dependencies/README.txt and dependencies/PROVENANCE.json first.
@@ -63,14 +70,14 @@ INSTALL WHILE STOPPED
 - Use bundled SteamWorks if needed; preserve a compatible existing installation.
 - Keep cfg/sourcemod/smak_strange.cfg if present, including a recipient's custom
   reporting rate. New defaults: sm_strange_enabled1 and
-  sm_strange_reports_per_second20. The plugin creates the config if absent.
+  sm_strange_reports_per_second20 and sm_strange_batch_entries480. The plugin creates the config if absent.
 - Set only the read/traverse permissions needed by the server account. No777,
   unrelated ownership changes, firewall changes or host security bypasses.
 - Leave source/ and third-party/ as source/notices outside runtime addons.
 
 ACTIVATE AND VERIFY
 After the authorized normal restart and map initialization, inspect meta
-version, meta list, sm version, sm exts list and sm plugins info smak_strange.smx. Require SteamWorks, Reader1.2.0 and menu1.3.0
+version, meta list, sm version, sm exts list and sm plugins info smak_strange.smx. Require SteamWorks, Reader1.2.0 and menu1.4.0
 running, and no new reader/gamedata errors. Reading a .so's ELF header or
 GetSMExtAPI export is not proof it loaded. Reloading an SMX cannot update a .so.
 

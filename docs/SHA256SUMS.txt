@@ -1,4 +1,4 @@
-deb5cb0ad831af0dfeb5579ad4e59ea40f93f776c73bd77e238c1a7a1905b707  smak-strange-manager-1.3.0-windows.zip
-3280861a0b45233dc7e8f68191b351a334801589188b20aafcc4783c5f6e904d  smak-strange-manager-1.3.0-windows-no-sm-mm.zip
-f2b77b1f68176083171a7e0415cf2ff9b02fcf06c51ce7f8fa9838dbfe31f23e  smak-strange-manager-1.3.0-linux.zip
-f2ebdde7b1657094f25ba29b180af525e85d742ee4bcfcfc8536a847707499e7  smak-strange-manager-1.3.0-linux-no-sm-mm.zip
+0b3149b9035d3c3bfed9925ec3726cdacea4da16bf6780031d6c39b4c2c6bafe  smak-strange-manager-1.4.0-windows.zip
+85a93930eee2f4893fda28ed5e5b99b96c0cba43fc3689a0072b6b3767d49a6b  smak-strange-manager-1.4.0-windows-no-sm-mm.zip
+127a36eded6c4f889ea14a6fe96a52fb942864493b7e9af0bd2001d64e6bca4e  smak-strange-manager-1.4.0-linux.zip
+122b76b00bd00865e237d52d2fc12a0b240e9641ce10c19369a126768bbfece0  smak-strange-manager-1.4.0-linux-no-sm-mm.zip

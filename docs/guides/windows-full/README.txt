@@ -1,12 +1,19 @@
-Strange Manager 1.3.0 - Windows TF2 dedicated server bundle
+Strange Manager 1.4.0 - Windows TF2 dedicated server bundle
+BATCHED REPORTING IN 1.4.0
+Every menu-selected equipped weapon, part, hat or misc score event uses
+the same 1097 sender. It repeats omitted-increment +1 entries for the
+selected item and events. sm_strange_reports_per_second keeps its old
+name but now means shared envelopes/sec (default20);
+sm_strange_batch_entries defaults480. The packet cap is14,408 bytes,
+so fewer entries can fit. Status counts attempts, not saved credits.
 
 Players open !strange to select equipped Strange weapons, hats/miscs and their
 installed counters/parts, tick several counters, choose a count PER counter,
-review and Start. Kills + Headshots at 10 each queues 20 separate +1 reports.
+review and Start. Kills + Headshots at 10 each queues 20 nested +1 reports in one 1097 envelope.
 Reporting requires a spawned authenticated player and an alive enemy human.
 
 INCLUDED
-- Strange Manager menu 1.3.0, native reader 1.2.0 (x86 and x64), schema,
+- Strange Manager menu 1.4.0, native reader 1.2.0 (x86 and x64), schema,
   editable gamedata, plugin/native source and SDK/license notices.
 - SteamWorks 1.2.167 for SourceMod1.12 Windows, both DLLs and its include.
 - dependencies/mmsource-1.12.0-git1231-windows.zip
@@ -33,10 +40,11 @@ SETUP
 4. In tf/cfg/sourcemod/smak_strange.cfg, use these defaults unless customized:
      sm_strange_enabled "1"
      sm_strange_reports_per_second "20"
+     sm_strange_batch_entries "480"
    The plugin creates this file on first load if absent. Preserve other values.
 5. Start normally. In the SERVER console check meta version, meta list,
    sm version, sm exts list and sm plugins info smak_strange.smx.
-   Expect SourceMod/SteamWorks, Reader1.2.0 and menu1.3.0 running. Spawn and
+   Expect SourceMod/SteamWorks, Reader1.2.0 and menu1.4.0 running. Spawn and
    type !strange. Reloading only the SMX cannot replace a loaded reader DLL.
 
 GAME UPDATES AND STATUS
@@ -44,8 +52,8 @@ The reader uses gamedata signatures and layouts, with no TF2 file-hash/CRC/build
 whitelist or fixed function RVAs. Bindings can survive routine game updates;
 actual code/layout changes may still require gamedata maintenance. Missing,
 ambiguous or invalid bindings refuse load. Package hashes verify files only.
-The shared default20/sec budget is a 50ms minimum gap, subject to server frames,
-not20/sec for every counter/player. Status counts reports, not acknowledged
+The shared default is20 envelopes/sec, subject to server frames. Each
+envelope can contain up to480 nested reports within a14,408-byte cap. Status counts reports, not acknowledged
 saved inventory changes. Confirm each saved counter using inventory readbacks.
 Live x64 loading and Phlog/cosmetic counter reads have been verified; all500
 observed report submissions returned transport OK. That does not verify their

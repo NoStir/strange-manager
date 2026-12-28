@@ -1,8 +1,15 @@
-STRANGE MANAGER 1.3.0 - AI SETUP FOR EXISTING SOURCEMOD/METAMOD SERVERS
+STRANGE MANAGER 1.4.0 - AI SETUP FOR EXISTING SOURCEMOD/METAMOD SERVERS
+BATCHED REPORTING IN 1.4.0
+Every menu-selected equipped weapon, part, hat or misc score event uses
+the same 1097 sender. It repeats omitted-increment +1 entries for the
+selected item and events. sm_strange_reports_per_second keeps its old
+name but now means shared envelopes/sec (default20);
+sm_strange_batch_entries defaults480. The packet cap is14,408 bytes,
+so fewer entries can fit. Status counts attempts, not saved credits.
 Windows TF2 dedicated servers, x86 and x64
 
 FOR THE SERVER OWNER
-Give your agent this file AND smak-strange-manager-1.3.0-windows-no-sm-mm.zip.
+Give your agent this file AND smak-strange-manager-1.4.0-windows-no-sm-mm.zip.
 This smaller ZIP is for someone who ALREADY has SourceMod/Metamod installed.
 Do not reinstall those frameworks or change server architecture for this task.
 Tell it your TF2 dedicated-server folder or hosting-panel access, if known.
@@ -34,7 +41,7 @@ what is missing. Do not assume the original developer's C:\TF path exists here.
 - Inspect SourceMod, Metamod and SteamWorks versions and architecture. Working
   reference stack: SourceMod 1.12.0.7265, Metamod 1.12.0.1231 and SteamWorks
   1.2.167 built for SM1.12. These are tested versions, not a claim of latest.
-  The menu is 1.3.0; the bundled reader is 1.2.0. That difference is expected.
+  The menu is 1.4.0; the bundled reader is 1.2.0. That difference is expected.
   Another runtime branch is unqualified; do not silently downgrade or replace
   the recipient's runtime. Resolve compatibility before activation.
 
@@ -126,13 +133,14 @@ Use tf/cfg/sourcemod/smak_strange.cfg. The plugin creates it on first load if
 absent; alternatively create that file containing:
   sm_strange_enabled "1"
   sm_strange_reports_per_second "20"
+  sm_strange_batch_entries "480"
 For an existing file, edit only the relevant values; preserve other settings
 and any recipient-requested custom rate. Check for later overrides in their
 server configs if the live value differs. Do not append duplicate settings.
-20 is the SHARED server report budget, a 50ms completion-based minimum gap,
-not 20 reports per counter/player. Server frames can make it slower. A prior
-single-event test credited 100/100 at about 16.66 actual reports/sec; this is
-not a guarantee for all counters, multiple users or indefinite operation.
+20 is the SHARED 1097-envelope budget per second, subject to server frames.
+The legacy cvar name is retained. Each envelope carries up to480 nested
+reports within a14,408-byte packet cap. Credit for a score type still
+depends on the GC; transport success is not saved-credit confirmation.
 The optional SourceMod command access override sm_strange_use controls menu
 access and defaults to everyone. Preserve existing administrator policy.
 
@@ -151,7 +159,7 @@ Then run in the SERVER console (or already-authorized RCON):
   sm_strange_enabled
   sm_strange_reports_per_second
 Expected: SteamWorks running, Strange Manager Reader 1.2.0 running, Strange
-Manager 1.3.0 Status: running, enabled=1 and rate=20 unless customized.
+Manager 1.4.0 Status: running, enabled=1 and rate=20 unless customized.
 These checks do not submit counter reports. Do not use sm_gc1071_test or add
 the developer's separate experimental/capture plugins; they are unnecessary.
 Read tf/addons/sourcemod/logs/errors_*.log for exact load failures. Do not claim
@@ -179,7 +187,7 @@ Only installed counters/parts are selectable. Examples:
   Rifle: Kills + Headshot Kills
   Phlog: Kills + Critical Kills + Kills While Invuln UberCharged
 Tick desired counters -> Continue -> count PER counter -> review -> Start.
-10 each on two selected events means 20 separate +1 reports. The job alternates
+10 each on two selected events means 20 nested +1 reports in one 1097 envelope. The job alternates
 events under one budget and shows attempted progress for each. An authenticated
 alive enemy human is required for reporting. Do not spawn bots or substitute
 identities as a workaround. Keep Start and inventory-changing tests owner-led

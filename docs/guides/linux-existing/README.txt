@@ -1,4 +1,11 @@
-Strange Manager 1.3.0 - Linux existing-server edition
+Strange Manager 1.4.0 - Linux existing-server edition
+BATCHED REPORTING IN 1.4.0
+Every menu-selected equipped weapon, part, hat or misc score event uses
+the same 1097 sender. It repeats omitted-increment +1 entries for the
+selected item and events. sm_strange_reports_per_second keeps its old
+name but now means shared envelopes/sec (default20);
+sm_strange_batch_entries defaults480. The packet cap is14,408 bytes,
+so fewer entries can fit. Status counts attempts, not saved credits.
 
 For Linux x86/x86_64 TF2 dedicated servers already running compatible Metamod
 and stable SourceMod1.12. This ZIP includes SteamWorks, but not either framework.
@@ -11,7 +18,7 @@ inventory increments still need an owner test. Windows observations do not
 establish Linux acceptance. Treat this first Linux package as a test release.
 
 INCLUDED
-- Platform-independent Strange Manager menu1.3.0 and counter/item catalogue.
+- Platform-independent Strange Manager menu1.4.0 and counter/item catalogue.
 - Native Reader1.2.0 Linux .so files for32/64, plus Linux-specific gamedata.
 - Unmodified official SteamWorks1.2.167 SM1.12 Linux32/64 and its include.
 - Reader/menu source, SDK notices, SteamWorks source/license/provenance.
@@ -34,15 +41,16 @@ INSTALL
    Preserve existing cfg/sourcemod/smak_strange.cfg. New installations default:
      sm_strange_enabled "1"
      sm_strange_reports_per_second "20"
+     sm_strange_batch_entries "480"
 5. Restart normally. Check server-console sm exts list and
    sm plugins info smak_strange.smx after map initialization. Expect SteamWorks,
-   Reader1.2.0 and menu1.3.0 running. A menu-only reload cannot replace a .so.
+   Reader1.2.0 and menu1.4.0 running. A menu-only reload cannot replace a .so.
 
 USE AND TEST
 Spawn, type !strange, choose an equipped item, tick counters, Continue, choose a
 count PER counter, review and Start. Kills+Headshots at10 each sends20 reports.
-An alive authenticated enemy human is required for reporting. The20/sec budget
-is shared across players/counters, with a50ms minimum gap subject to frames.
+An alive authenticated enemy human is required for reporting. The20 envelopes/sec budget is shared across players. An envelope may
+contain up to480 nested reports within a14,408-byte cap.
 Progress and transport=0 mean submitted reports, not saved inventory credit.
 Begin with one report and an independently refreshed inventory before/after.
 Also test Stop, reconnect, item replacement, missing parts and two-player use.
