@@ -4,11 +4,13 @@ A standalone SourceMod server plugin with an `!strange` menu for equipped Strang
 
 **[Download and setup →](https://nostir.github.io/strange-manager/)**
 
+**No TF2 server yet?** On 64-bit Windows, we recommend [TF2 Server Setup](https://github.com/NoStir/strange-manager/releases/download/v1.4.0/TF2-Server-Setup-Windows.zip). Extract the ZIP to a local folder with about 20 GB free, double-click `TF2 Server.cmd` and press Enter to install. Press Enter again to start. It downloads the dedicated server through SteamCMD and installs Metamod, SourceMod, SteamWorks and Strange Manager. See the [setup guide](docs/guides/windows-setup/README.txt) for joining and inviting friends. Offline setup checks passed. A fresh install and live join still need testing.
+
 Four server bundles and two source-only packages are available in **[Releases](https://github.com/NoStir/strange-manager/releases/tag/v1.4.0)**: Windows and Linux, each with or without bundled SourceMod + Metamod. The four server bundles include SteamWorks, setup guides and source/license material. The two source-only packages contain source and build scripts; bring your own SourceMod, Metamod and SteamWorks API.
 
 Linux32/64 is a test release. Compilation, static binding and package checks have passed; live Linux loading and saved inventory changes still need testing.
 
-## Setup
+## Setup on an existing server
 
 1. Choose your platform. Use the full bundle for a fresh framework installation, or the smaller package if compatible SourceMod/Metamod are already installed.
 2. Follow the README in that ZIP. Stop the server before replacing loaded native extensions. Preserve existing configuration and compatible frameworks.
@@ -20,7 +22,7 @@ For assisted setup, give your agent **the chosen ZIP and its `AI-Setup-README.tx
 
 GitHub Pages publishes `main:/docs`. The site is static HTML/CSS/JavaScript with no package manager, build tool, external fonts or analytics. Binary ZIPs are release assets, not Git objects. The source for the distributed plugin and its dependencies is included in the packages; this repository contains the download website.
 
-For a new release, update `docs/downloads.json`, the four server-bundle links/sizes/checksums in `docs/index.html`, version labels, `docs/SHA256SUMS.txt` and the matching guides under `docs/guides/`. Upload the six release assets, including two source-only ZIPs, before linking a new version. Preserve the distinction between Windows owner observations and Linux live acceptance. Do not imply that all detected counters persist.
+For a new release, verify the Windows installer’s pinned bundle URL and SHA-256 first. Upload the installer, four server bundles and two source-only ZIPs before linking them. Update the download links, sizes and checksums in `docs/index.html`, `docs/downloads.json`, `docs/SHA256SUMS.txt` and the matching guides under `docs/guides/`. Keep the Windows installer guide separate from the four pairs of manual and AI setup guides. Distinguish offline tests from live checks and avoid promising that every counter persists.
 
 Website source is MIT licensed. Bundled plugin and third-party components retain their respective licenses and notices inside each ZIP.
 

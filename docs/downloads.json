@@ -4,6 +4,15 @@
   "readerVersion": "1.2.0",
   "packages": [
     {
+      "id": "windows-setup",
+      "platform": "Windows",
+      "edition": "New server setup (64-bit)",
+      "filename": "TF2-Server-Setup-Windows.zip",
+      "bytes": 8196,
+      "sha256": "f08f431ef7e2ae912401061b56502a422b706aaa0a1938bfb204bd22119c5259",
+      "url": "https://github.com/NoStir/strange-manager/releases/download/v1.4.0/TF2-Server-Setup-Windows.zip"
+    },
+    {
       "id": "windows-full",
       "platform": "Windows",
       "edition": "Full bundle",

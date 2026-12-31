@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Strange Manager — TF2 server plugin</title>
-  <meta name="description" content="Strange Manager for TF2. An in-game menu for equipped Strange item counters. Windows and Linux downloads, installation guides and source.">
+  <meta name="description" content="Set up a new TF2 dedicated server with Strange Manager on Windows, or download the plugin for an existing Windows or Linux server.">
   <meta name="theme-color" content="#2c2824">
   <meta property="og:title" content="Strange Manager for TF2">
-  <meta property="og:description" content="SourceMod plugin. Windows and Linux downloads, with or without bundled SourceMod and Metamod.">
+  <meta property="og:description" content="No TF2 server yet? Get the Windows server installer or choose a plugin bundle for an existing server.">
   <meta property="og:type" content="website">
   <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
-  <link rel="stylesheet" href="assets/style.css?v=3">
+  <link rel="stylesheet" href="assets/style.css?v=4">
   <script src="assets/site.js" defer></script>
 </head>
 <body>
@@ -36,7 +36,28 @@
         <h2 id="downloads-title">Downloads <span>v1.4.0</span></h2>
         <a href="https://github.com/NoStir/strange-manager/releases/tag/v1.4.0">Release notes</a>
       </div>
-      <p class="section-note">Use the full bundle for a fresh installation. If you already have SourceMod and Metamod, use Plugin + SteamWorks.</p>
+      <article class="server-setup" id="windows-setup" aria-labelledby="new-server-title">
+        <div>
+          <div class="setup-label"><strong>Recommended</strong> Windows 64-bit</div>
+          <h3 id="new-server-title">No TF2 server yet?</h3>
+          <p>The installer uses SteamCMD to download a new TF2 dedicated server and sets up Metamod, SourceMod, SteamWorks and Strange Manager for you.</p>
+          <p>Extract the ZIP, double-click <code>TF2 Server.cmd</code> and press Enter to install.</p>
+        </div>
+        <div class="setup-action">
+          <a class="download" href="https://github.com/NoStir/strange-manager/releases/download/v1.4.0/TF2-Server-Setup-Windows.zip" aria-label="Download TF2 server setup for 64-bit Windows">Download setup <span aria-hidden="true">↓</span></a>
+          <span class="file-size">8.2 KB ZIP · Allow 20 GB free</span>
+          <div class="setup-links">
+            <a href="#new-server">How to start</a>
+            <a href="guides/windows-setup/README.txt">README</a>
+          </div>
+          <details class="checksum">
+            <summary>SHA-256</summary>
+            <div><code>f08f431ef7e2ae912401061b56502a422b706aaa0a1938bfb204bd22119c5259</code><button type="button" data-copy="f08f431ef7e2ae912401061b56502a422b706aaa0a1938bfb204bd22119c5259" aria-label="Copy checksum for Windows server setup">Copy</button></div>
+          </details>
+        </div>
+      </article>
+      <h3 class="existing-title">Already have a server?</h3>
+      <p class="section-note">Choose Plugin + SteamWorks if you already have SourceMod and Metamod. Otherwise, choose the full bundle for your server.</p>
       <div class="platform-grid">
       <article class="platform" aria-labelledby="windows-title">
         <header class="platform-heading">
@@ -123,22 +144,31 @@
           </div>
       </article>
       </div>
-      <p class="download-note">All four ZIPs include the plugin, native reader, source, licenses and setup guides. Full bundles include SourceMod 1.12 and Metamod 1.12. The TF2 server is a separate installation. Source-only Windows and Linux ZIPs are on the release page.</p>
+      <p class="download-note">These four bundles require an existing TF2 dedicated server. They include the plugin, native reader, source, licenses and setup guides. Full bundles include SourceMod 1.12 and Metamod 1.12. Source-only Windows and Linux ZIPs are on the release page.</p>
     </section>
 
     <section id="setup" class="text-section" aria-labelledby="setup-title">
       <h2 id="setup-title">Installation</h2>
+      <h3 id="new-server">New Windows server</h3>
+      <ol class="install-steps">
+        <li>Extract the <a href="#windows-setup">Windows setup ZIP</a> to a folder you want to keep. Allow about 20 GB of free space. Double-click <code>TF2 Server.cmd</code> and press Enter.</li>
+        <li>When setup finishes, press Enter again to start the server. Leave both windows open.</li>
+        <li>Open TF2 through Steam. Once the map loads, paste the yellow join command into the TF2 developer console. Pick a team and class, then type <code>!strange</code> in chat.</li>
+      </ol>
+      <p class="ai-note">The join command contains your server password. Keep it private. For help inviting friends, updating or enabling the console, see the <a href="guides/windows-setup/README.txt">Windows setup guide</a>.</p>
+      <h3>Existing Windows or Linux server</h3>
       <ol class="install-steps">
         <li>Download your package and read its README. Stop the server before replacing native extensions.</li>
-        <li>For a new setup, install bundled Metamod, then SourceMod into <code>tf/</code>. Merge the plugin’s <code>addons/</code> into <code>tf/</code>. Keep compatible existing frameworks and configs.</li>
+        <li>If your server needs the frameworks, install bundled Metamod, then SourceMod into <code>tf/</code>. Merge the plugin’s <code>addons/</code> into <code>tf/</code>. Keep compatible existing frameworks and configs.</li>
         <li>Restart, check that the plugin and extensions loaded, then spawn and type <code>!strange</code> in chat. Select an item, tick the counters, choose an amount and confirm.</li>
       </ol>
-      <p class="ai-note"><strong>Using an AI agent?</strong> Give it your chosen ZIP and its <code>AI-Setup-README.txt</code>. The file has instructions for that platform and package.</p>
+      <p class="ai-note"><strong>Using an AI agent?</strong> Give it your existing-server bundle and the <code>AI-Setup-README.txt</code> inside.</p>
     </section>
 
     <section class="text-section" aria-labelledby="notes-title">
       <h2 id="notes-title">Usage &amp; compatibility</h2>
       <dl class="notes">
+        <div><dt>Windows setup</dt><dd>The installer passed offline checks. A fresh install and live join still need testing. Setup leaves your firewall and router settings alone.</dd></div>
         <div><dt>Multiple counters</dt><dd>Select several counters together. The amount applies to each: 10 Kills + 10 Headshot Kills sends 20 nested reports in one batch.</dd></div>
         <div><dt>Server requirements</dt><dd>Reporting requires an owned, equipped item with a detected counter and an alive authenticated enemy human. The default is 20 batches per second shared across players. Each batch carries up to 480 reports within a 14,408-byte packet; server frames may lower the actual rate.</dd></div>
         <div><dt>Saved counts</dt><dd>A submitted report is not confirmation of saved credit. Reload Steam inventory to check. Spirit of Giving is detected, but standalone reports have not demonstrated saved credit.</dd></div>

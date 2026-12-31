@@ -1,3 +1,4 @@
+f08f431ef7e2ae912401061b56502a422b706aaa0a1938bfb204bd22119c5259  TF2-Server-Setup-Windows.zip
 0b3149b9035d3c3bfed9925ec3726cdacea4da16bf6780031d6c39b4c2c6bafe  smak-strange-manager-1.4.0-windows.zip
 85a93930eee2f4893fda28ed5e5b99b96c0cba43fc3689a0072b6b3767d49a6b  smak-strange-manager-1.4.0-windows-no-sm-mm.zip
 127a36eded6c4f889ea14a6fe96a52fb942864493b7e9af0bd2001d64e6bca4e  smak-strange-manager-1.4.0-linux.zip
