@@ -44,6 +44,45 @@ h1 { color: var(--accent); font: 48px/1.1 var(--display); text-transform: upperc
 .intro > p { max-width: 780px; color: #d3c9b5; }
 code { color: #eddbb7; font: .92em/1.5 Consolas, "Liberation Mono", monospace; }
 .intro code { padding: 2px 6px; background: #1e1b18; border-radius: 3px; }
+.discord-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+.discord-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 5px 16px 5px 6px;
+  border: 1px solid #9ca6ff;
+  border-bottom: 4px solid #303378;
+  border-radius: 6px;
+  background: linear-gradient(#5865f2, #4a50c5);
+  box-shadow: inset 0 1px #ffffff45, 0 2px 0 #19151b;
+  color: #fff9e8;
+  font: 18px/1.1 var(--display);
+  text-transform: uppercase;
+  text-decoration: none;
+  text-shadow: 1px 2px #25204b99;
+}
+.discord-profile {
+  background: linear-gradient(#7460b4, #59458e);
+  border-color: #b5a0e7;
+  border-bottom-color: #392b5b;
+}
+.discord-slot {
+  display: grid;
+  place-items: center;
+  flex: 0 0 36px;
+  height: 34px;
+  color: white;
+  background: #1f193f69;
+  border-radius: 4px;
+  box-shadow: inset 0 2px 2px #19162e85, 0 1px #ffffff47;
+}
+.discord-button:hover, .discord-button:focus-visible {
+  color: white;
+  border-color: #f5cf85;
+  border-bottom-color: #41325b;
+  box-shadow: inset 0 0 0 1px #f5cf85, 0 2px 0 #19151b;
+}
+.discord-button:active { transform: translateY(2px); box-shadow: inset 0 3px 5px #231a4e80; }
 #downloads { padding: 21px 22px 17px; background: #231f1b; border: 1px solid #171411; border-bottom-color: #74624d; border-radius: 7px; box-shadow: inset 0 2px 3px #14110f; }
 h2 { color: var(--cream); font: 26px/1.2 var(--display); text-transform: uppercase; }
 .section-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 20px; }
@@ -114,6 +153,7 @@ h2 { color: var(--cream); font: 26px/1.2 var(--display); text-transform: upperca
   .package-info > p { min-height: 38px; }
 }
 @media (max-width: 760px) {
+  .discord-button { gap: 9px; padding-right: 10px; font-size: 15px; }
   .server-setup { grid-template-columns: minmax(0, 1fr); gap: 15px; padding: 16px; }
   .server-setup h3 { font-size: 25px; }
   .server-setup p { font-size: 13px; }
@@ -130,6 +170,8 @@ h2 { color: var(--cream); font: 26px/1.2 var(--display); text-transform: upperca
   h1 { font-size: 38px; }
   .intro { padding-bottom: 21px; }
   .intro > p { font-size: 14px; }
+  .discord-actions { gap: 9px; margin-top: 15px; }
+  .discord-button { width: 100%; font-size: 17px; }
   .release-line { font-size: 11px; }
   #downloads { padding: 16px 12px; }
   h2 { font-size: 23px; }
@@ -152,6 +194,7 @@ h2 { color: var(--cream); font: 26px/1.2 var(--display); text-transform: upperca
   .site-footer > div { gap: 15px; }
 }
 @media (max-width: 380px) {
+  .discord-button { font-size: clamp(15px, 4.7vw, 17px); }
   .site-header { flex-direction: column; align-items: flex-start; }
   .site-name { padding-bottom: 0; }
   nav { width: 100%; }

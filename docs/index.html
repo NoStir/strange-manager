@@ -10,7 +10,7 @@
   <meta property="og:description" content="No TF2 server yet? Get the Windows server installer or choose a plugin bundle for an existing server.">
   <meta property="og:type" content="website">
   <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
-  <link rel="stylesheet" href="assets/style.css?v=4">
+  <link rel="stylesheet" href="assets/style.css?v=5">
   <script src="assets/site.js" defer></script>
 </head>
 <body>
@@ -29,10 +29,21 @@
       <h1 id="title">Strange Manager</h1>
       <p>Increment counters on equipped Strange weapons, parts, hats and miscs.
         Players select an item and its counters through the <code>!strange</code> chat menu.</p>
-      <p class="package-links" id="discord">
-        <a href="https://discord.gg/NrvqWwjJDc" target="_blank" rel="noopener noreferrer"><strong>Join our Discord server</strong></a>
-        <a href="https://discord.com/users/825968815191228426" target="_blank" rel="noopener noreferrer">NoStir’s Discord profile</a>
-      </p>
+      <div class="discord-actions" id="discord">
+        <a class="discord-button" href="https://discord.gg/NrvqWwjJDc" target="_blank" rel="noopener noreferrer">
+          <span class="discord-slot"><img src="assets/discord-white.svg" width="24" height="18" alt=""></span>
+          Join our Discord server
+        </a>
+        <a class="discord-button discord-profile" href="https://discord.com/users/825968815191228426" target="_blank" rel="noopener noreferrer">
+          <span class="discord-slot">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <circle cx="12" cy="7.5" r="4.8"/>
+              <path d="M3 21v-2c0-3.4 4.8-5.2 9-5.2s9 1.8 9 5.2v2z"/>
+            </svg>
+          </span>
+          NoStir’s Discord profile
+        </a>
+      </div>
     </section>
 
     <section id="downloads" aria-labelledby="downloads-title">
